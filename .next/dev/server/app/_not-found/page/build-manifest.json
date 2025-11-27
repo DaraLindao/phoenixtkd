@@ -1,0 +1,22 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/ea986_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_117dbc2e._.js",
+    "static/chunks/ea986_next_dist_compiled_react-dom_60677bd7._.js",
+    "static/chunks/ea986_next_dist_compiled_react-server-dom-turbopack_766263dd._.js",
+    "static/chunks/ea986_next_dist_compiled_next-devtools_index_b752ed57.js",
+    "static/chunks/ea986_next_dist_compiled_91df8910._.js",
+    "static/chunks/ea986_next_dist_client_40bf84c3._.js",
+    "static/chunks/ea986_next_dist_5013782b._.js",
+    "static/chunks/ea986_@swc_helpers_cjs_f2f94774._.js",
+    "static/chunks/Downloads_taekwondoo_a0ff3932._.js",
+    "static/chunks/turbopack-Downloads_taekwondoo_850a96f1._.js"
+  ],
+  "pages": {},
+  "ampFirstPages": []
+}
